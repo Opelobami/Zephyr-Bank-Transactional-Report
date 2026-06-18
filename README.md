@@ -88,13 +88,13 @@ Fee revenue itself is healthy and consistent; the H1 finding is not about lost i
 
 ## Documentation  
 
-[**View pbix, pdf snapshot excel and docs file**]()
+[**View pbix, pdf snapshot excel and docs file**](https://drive.google.com/drive/folders/1YrClNDBD5KaY-baX-HrTeIA9ZY0ukKuA?usp=drive_link)
 
 ---
 
 ## Dashboard Visualization
 
-[**View the dashboard screenshot here**]()
+[**View the dashboard screenshot here**](https://drive.google.com/file/d/1sXDNBpWGt_Y0U7k8cpQ7tmK5wLMPOxHq/view?usp=drive_link)
 
 ---
 ## 🤝 Connect & Feedback
